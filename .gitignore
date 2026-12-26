@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+*.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private keys
+*.pem
+*.key
+
+# Allow safe environment templates
+!.env.example
+!**/.env.example
+
+# Private admin maintenance scripts
+/backend/promote_recruiter.py
+/backend/reset_recruiter_password.py
+/backend/patch_notifications.py
+*.backup
